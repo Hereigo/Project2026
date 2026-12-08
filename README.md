@@ -1,3 +1,3 @@
 # Project2026
 
-Learning technologies project.
+Technology training project.
