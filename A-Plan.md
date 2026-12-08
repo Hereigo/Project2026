@@ -1,6 +1,3 @@
-I want to be prepared to pass a matrix test to establish myself as a senior software developer in the development of dotnet web-based enterprise applications. How to quickly check my gaps and quickly prepare for the test?
----
-
 A "skill matrix" test for a senior .NET web/enterprise developer usually rates you per area on a scale like **Aware → Can use → Can explain trade-offs → Can design and teach**. Seniors are expected to be at level 3–4 in the core areas. Here's a fast way to find your gaps and close them.
 
 ## Step 1: Rate yourself honestly (about 1 hour)
